@@ -4,7 +4,6 @@ A hands-free desktop voice assistant. Say **"Lisa"**, give a command, and Lisa o
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green) ![Tests](https://img.shields.io/badge/tests-pytest-brightgreen)
 
-> 📹 **Demo:** _add your demo GIF/video here (`docs/demo.gif`)_
 
 ## ✨ Features
 
